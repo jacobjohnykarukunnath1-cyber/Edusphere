@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduFlex - Learning Your Way</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Montserrat', sans-serif; }
+    body { background: linear-gradient(135deg, #f0f9ff, #cbebff); color:#333; scroll-behavior: smooth;}
+    a { text-decoration: none; color: inherit; }
+    button { cursor: pointer; }
+
+    /* Header */
+    header { display:flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: #00c6ff; color: white; position: sticky; top:0; z-index:100; }
+    header img { height:60px; }
+    nav a { margin-left: 30px; font-weight: 600; transition: 0.3s; }
+    nav a:hover { color: #ffd700; }
+
+    /* Hero Section */
+    .hero { display:flex; flex-direction: column; align-items: center; justify-content: center; text-align:center; padding:100px 20px; background: url('front-screen.jpg') no-repeat center/cover; color: white; }
+    .hero h1 { font-size: 3em; margin-bottom: 20px; text-shadow: 2px 2px 8px rgba(0,0,0,0.3); }
+    .hero p { font-size: 1.2em; margin-bottom: 30px; }
+    .hero button { background: #ffd700; border:none; padding:15px 30px; font-size:1em; font-weight:700; border-radius:10px; transition:0.3s; }
+    .hero button:hover { background:#ffb700; }
+
+    /* Features Section */
+    .features { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap:30px; padding:80px 50px; }
+    .feature-card { background: white; padding:30px; border-radius:20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align:center; transition:0.3s; }
+    .feature-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.15); }
+    .feature-card h3 { margin-bottom:15px; color:#00c6ff; }
+    .feature-card p { font-size:0.95em; }
+
+    /* Hotseat Section */
+    .hotseat { background:#fffae6; padding:60px 50px; text-align:center; border-radius:20px; margin:50px; box-shadow:0 10px 25px rgba(0,0,0,0.1); }
+    .hotseat h2 { font-size:2em; margin-bottom:20px; color:#ff8c00; }
+    .hotseat p { font-size:1.1em; font-style:italic; color:#333; }
+
+    /* Call to Action */
+    .cta { background:#00c6ff; color:white; padding:60px 20px; text-align:center; }
+    .cta h2 { font-size:2.5em; margin-bottom:20px; }
+    .cta button { background:#ffd700; border:none; padding:15px 40px; font-size:1em; font-weight:700; border-radius:10px; transition:0.3s; }
+    .cta button:hover { background:#ffb700; }
+
+    /* Footer */
+    footer { background:#333; color:white; padding:40px 50px; text-align:center; }
+    footer p { margin-bottom:10px; }
+    footer a { color:#ffd700; margin: 0 10px; }
+
+    /* Animations */
+    .fade-in { opacity:0; animation: fadeIn 1.2s forwards; }
+    @keyframes fadeIn { to { opacity:1; } }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="logo.png" alt="EduFlex Logo">
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#hotseat">Hotseat</a>
+      <a href="#cta">Get Started</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero fade-in">
+    <h1>Learn Any Subject, Anywhere!</h1>
+    <p>Switch subjects, join live classes, connect with tutors, and ace exams—all in one platform.</p>
+    <button>Start Learning</button>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="feature-card fade-in">
+      <h3>Subject Switching</h3>
+      <p>Choose the subjects you love, even if your school doesn’t offer them.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <h3>Live Classes</h3>
+      <p>Join interactive classes hosted by top educators in Kerala.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <h3>Tutors</h3>
+      <p>Get personalized help from experienced tutors anytime.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <h3>Smart Chatbot</h3>
+      <p>Instant doubt resolution and guidance from our AI assistant.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <h3>Exams & Practice</h3>
+      <p>Take tests, track progress, and prepare effectively for exams.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <h3>Innovative Learning Tools</h3>
+      <p>Engaging quizzes, study aids, and interactive resources to boost learning.</p>
+    </div>
+  </section>
+
+  <!-- Hotseat Section -->
+  <section class="hotseat" id="hotseat">
+    <h2>Hotseat Spotlight: Midwife Introduction</h2>
+    <p>"Hello everyone! I am your midwife today, guiding new life into the world. With care and courage, I help the tiniest heart take its first breath!"</p>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta" id="cta">
+    <h2>Ready to Transform Your Learning?</h2>
+    <button>Join EduFlex Today</button>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>© 2025 EduFlex. All rights reserved.</p>
+    <p>Contact: <a href="mailto:support@eduflex.com">support@eduflex.com</a></p>
+    <p>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">LinkedIn</a>
+    </p>
+  </footer>
+
+  <script>
+    // Scroll fade-in animation
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.3, rootMargin: "0px 0px -50px 0px" };
+    const appearOnScroll = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if(!entry.isIntersecting) return;
+        entry.target.style.opacity = 1;
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+    faders.forEach(fader => appearOnScroll.observe(fader));
+  </script>
+
+</body>
+</html>
